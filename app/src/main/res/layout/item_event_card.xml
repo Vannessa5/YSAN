@@ -1,0 +1,55 @@
+<!-- res/layout/item_event_card.xml -->
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_margin="8dp"
+    app:cardElevation="4dp"
+    tools:listitem="@layout/item_event_card"
+    app:cardCornerRadius="12dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+
+        <ProgressBar
+            android:id="@+id/progressCapacity"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="8dp"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+         android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+            android:id="@+id/tvEventName"
+            android:text="Event Name"
+            android:textSize="18sp"
+            android:textStyle="bold"  />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/tvEventDate"
+            android:text="Event Date"
+            android:textSize="14sp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/tvVenue"
+            android:text="Venue"
+            android:textSize="14sp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/tvRegistrations"
+            android:text="Registrations: 0"
+            android:textSize="14sp"  />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

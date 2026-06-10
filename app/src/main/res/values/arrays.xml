@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="sports_categories">
+        <item>Soccer</item>
+        <item>Athletics</item>
+        <item>Basketball</item>
+        <item>Netball</item>
+        <item>Fitness</item>
+    </string-array>
+
+    <string-array name="event_status">
+        <item>Active</item>
+        <item>Full</item>
+        <item>Cancelled</item>
+        <item>Completed</item>
+    </string-array>
+</resources>

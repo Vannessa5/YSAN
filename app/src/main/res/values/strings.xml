@@ -1,0 +1,6 @@
+<resources>
+        <string name="select_category">Select Category</string>
+        <string name="event_status_prompt">Event Status</string>
+    <string name="app_name">YSNApp</string>
+    <string name="total_events">Total Events</string>
+</resources>
